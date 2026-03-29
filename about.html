@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Bella Pizza</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { pizza: { red: '#c0392b', dark: '#922b21', yellow: '#f39c12' } } } }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100 transition-colors duration-300">
+
+
+  <nav class="fixed top-0 w-full z-50 bg-white dark:bg-gray-900 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-pizza-red flex items-center gap-2">🍕 Bella Pizza</a>
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="index.html" class="hover:text-pizza-red transition">Home</a></li>
+        <li><a href="about.html" class="text-pizza-red font-bold">About</a></li>
+        <li><a href="menu.html" class="hover:text-pizza-red transition">Menu</a></li>
+        <li><a href="contact.html" class="hover:text-pizza-red transition">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <button id="themeToggle" class="p-2 rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 transition">
+          <i class="fas fa-moon dark:hidden"></i>
+          <i class="fas fa-sun hidden dark:inline"></i>
+        </button>
+        <button id="menuToggle" class="md:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-700">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-white dark:bg-gray-900 px-4 pb-4 border-t dark:border-gray-700">
+      <ul class="flex flex-col gap-3 font-medium pt-3">
+        <li><a href="index.html" class="block hover:text-pizza-red transition">Home</a></li>
+        <li><a href="about.html" class="block text-pizza-red font-bold">About</a></li>
+        <li><a href="menu.html" class="block hover:text-pizza-red transition">Menu</a></li>
+        <li><a href="contact.html" class="block hover:text-pizza-red transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <section class="pt-28 pb-16 bg-gradient-to-br from-red-50 to-yellow-50 dark:from-gray-800 dark:to-gray-900">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h1 class="text-5xl font-extrabold mb-4">About <span class="text-pizza-red">Us</span></h1>
+      <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+        A family tradition of authentic Italian pizza, passed down through generations with passion and love.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80"
+             alt="Our Restaurant" class="rounded-2xl shadow-xl w-full h-80 object-cover"/>
+      </div>
+      <div>
+        <span class="text-pizza-yellow font-semibold">Our Story</span>
+        <h2 class="text-4xl font-bold mt-2 mb-5">From Naples to <span class="text-pizza-red">Your Table</span></h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-4">
+          Bella Pizza was founded in 2010 by Chef Marco Rossi, who brought his family's secret recipes from Naples, Italy. What started as a small corner shop has grown into a beloved local institution.
+        </p>
+        <p class="text-gray-600 dark:text-gray-300 mb-4">
+          Every pizza we make follows the same traditional methods — hand-stretched dough, San Marzano tomatoes, and fresh mozzarella, baked in our authentic wood-fired oven at 900°F.
+        </p>
+        <p class="text-gray-600 dark:text-gray-300">
+          We believe great pizza is more than food — it's an experience, a memory, a moment shared with people you love.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-20 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+      <div class="bg-white dark:bg-gray-900 rounded-2xl p-8 shadow-lg border-l-4 border-pizza-red">
+        <div class="text-4xl mb-4">🎯</div>
+        <h3 class="text-2xl font-bold mb-3">Our Mission</h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          To serve the most authentic, delicious, and fresh Italian pizza using traditional recipes and the finest ingredients, while creating a warm and welcoming experience for every customer.
+        </p>
+      </div>
+      <div class="bg-white dark:bg-gray-900 rounded-2xl p-8 shadow-lg border-l-4 border-pizza-yellow">
+        <div class="text-4xl mb-4">🌟</div>
+        <h3 class="text-2xl font-bold mb-3">Our Vision</h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          To become the most loved pizza brand in the region, known for quality, consistency, and a passion for Italian culinary tradition — one slice at a time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-20 bg-white dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center mb-12">Meet Our <span class="text-pizza-red">Team</span></h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center group">
+          <div class="w-40 h-40 mx-auto rounded-full overflow-hidden shadow-lg mb-4 border-4 border-pizza-red group-hover:scale-105 transition">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=300&q=80" alt="Chef Marco" class="w-full h-full object-cover"/>
+          </div>
+          <h3 class="text-xl font-bold">Chef Marco Rossi</h3>
+          <p class="text-pizza-red font-medium">Founder & Head Chef</p>
+          <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">20+ years of Italian culinary expertise</p>
+        </div>
+        <div class="text-center group">
+          <div class="w-40 h-40 mx-auto rounded-full overflow-hidden shadow-lg mb-4 border-4 border-pizza-yellow group-hover:scale-105 transition">
+            <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=300&q=80" alt="Sofia" class="w-full h-full object-cover"/>
+          </div>
+          <h3 class="text-xl font-bold">Sofia Rossi</h3>
+          <p class="text-pizza-red font-medium">Operations Manager</p>
+          <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">Ensures every order is perfect</p>
+        </div>
+        <div class="text-center group">
+          <div class="w-40 h-40 mx-auto rounded-full overflow-hidden shadow-lg mb-4 border-4 border-pizza-red group-hover:scale-105 transition">
+            <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=300&q=80" alt="Luca" class="w-full h-full object-cover"/>
+          </div>
+          <h3 class="text-xl font-bold">Luca Ferrari</h3>
+          <p class="text-pizza-red font-medium">Sous Chef</p>
+          <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">Specialist in creative pizza toppings</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-xl font-bold text-white mb-3">🍕 Bella Pizza</h3>
+        <p class="text-sm">Authentic Italian pizza made with love since 2010.</p>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-pizza-red transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-pizza-red transition">About</a></li>
+          <li><a href="menu.html" class="hover:text-pizza-red transition">Menu</a></li>
+          <li><a href="contact.html" class="hover:text-pizza-red transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-white mb-3">Follow Us</h3>
+        <div class="flex gap-4 text-xl">
+          <a href="#" class="hover:text-pizza-red transition"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="hover:text-pizza-red transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-pizza-red transition"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-8 text-sm text-gray-500 border-t border-gray-700 pt-6">
+      © 2026 Bella Pizza. All rights reserved.
+    </div>
+  </footer>
+
+  <button id="backToTop" class="fixed bottom-6 right-6 bg-pizza-red text-white w-12 h-12 rounded-full shadow-lg hidden items-center justify-center hover:bg-pizza-dark transition z-50">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
